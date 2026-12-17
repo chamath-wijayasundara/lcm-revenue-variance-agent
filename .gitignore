@@ -1,0 +1,12 @@
+.env
+.mysql.env
+.local/
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+.vite-local/
+.DS_Store
+playwright-report/
+test-results/

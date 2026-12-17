@@ -1,0 +1,164 @@
+Received: from MAYP287MB3817.INDP287.PROD.OUTLOOK.COM (2603:1096:a01:150::12)
+ by MAZP287MB0502.INDP287.PROD.OUTLOOK.COM with HTTPS; Wed, 22 Apr 2026
+ 10:49:46 +0000
+Received: from MA0P287MB2910.INDP287.PROD.OUTLOOK.COM (2603:1096:a01:13f::14)
+ by MAYP287MB3817.INDP287.PROD.OUTLOOK.COM (2603:1096:a01:150::12) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9846.18; Wed, 22 Apr
+ 2026 10:49:44 +0000
+Received: from MA0P287MB2910.INDP287.PROD.OUTLOOK.COM
+ ([fe80::62ce:8b92:301d:57eb]) by MA0P287MB2910.INDP287.PROD.OUTLOOK.COM
+ ([fe80::62ce:8b92:301d:57eb%5]) with mapi id 15.20.9846.017; Wed, 22 Apr 2026
+ 10:49:44 +0000
+From: Hemavathy V <hemavathy.v@lowcodeminds.com>
+To: Hirushiharan Thevendran <hirushiharan.thevendran@lowcodeminds.com>
+Subject: Re: Idea to increase average deal size using analytics
+Thread-Topic: Idea to increase average deal size using analytics
+Thread-Index: AQHc0kWgWy2FIaqSXEWvTcwIRgrx/LXq5tr4
+Date: Wed, 22 Apr 2026 10:49:44 +0000
+Message-ID:
+	<MA0P287MB291079E051A3C9A0BF4A4FBE9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>
+References:
+	<MAZP287MB0502D7E361395F72D9379813822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>
+In-Reply-To:
+	<MAZP287MB0502D7E361395F72D9379813822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>
+Accept-Language: en-IN, en-US
+Content-Language: en-IN
+X-MS-Exchange-Organization-AuthAs: Internal
+X-MS-Exchange-Organization-AuthMechanism: 04
+X-MS-Exchange-Organization-AuthSource: MA0P287MB2910.INDP287.PROD.OUTLOOK.COM
+X-MS-Has-Attach:
+X-MS-Exchange-Organization-Network-Message-Id:
+	c113b801-8e84-4012-f04d-08dea05cdd77
+X-MS-Exchange-Organization-SCL: 1
+X-MS-TNEF-Correlator:
+X-MS-Exchange-Organization-RecordReviewCfmType: 0
+msip_labels:
+x-ms-publictraffictype: Email
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;auth:0;dest:I;ENG:(910005)(944506478)(944626604)(920097)(425001)(930201)(20251009189)(140003);
+X-Microsoft-Antispam-Message-Info:
+	F1Im4X6t76m0ZaLwXQxUXW4QxIeQMb4rCDMNDwdyBxIKziQ5RWkLCOwgsK4iTb3W9w3Q3ccMKaWw/JWWLZ7puDbkkwYNMKtd06plvnOQ7s/KFpTYgP786OjjF6MlRXywgUIHd+FCzzdwZ0XFkdxGX+XkQh9HQ1elSq7mI1GNQiquP+1aNSfofK53oJyeaEYhyh2MzPyMKouEsZ46vexrqLzfIuGgMEtQRDb/WKA+BiHutN9QhXzTYv/4yFMl6BMy+ZmEQMjMh59mVATeJc+bIXACTYt8279JQ1pbPaUOF0JvNSjUIsggP6yDXL9i7NsdykE0aE1tLhVv0rPgFeSsz1jEcV6M9/7dd6/pVEuzNK8C4b2rfNDJDyA0g1yLoOTyk/N+gve+voMFt6VjT5SwJczXSy92Vl2oawN3tYXsDlLq1UYDnfO1nxhdMDRO0+IhCsgwlVeQ5cfNr9/bTFJxJ5v+UKuk94oQSGtnVKua0nz1zoW4LluprWTucJGzvRmnfLH6Bcwxef8OOn4VBa9bIXZceyS2RUvHxcbYUIwZq9iqkrvQ60dHw7MtIhiUUTi234AaRxZwK7vOmPZkwXEY2O65+E7442qv1ywmeZ+LXO5XN9Olsmxx9K9JkrKm6yG91rLFs0s/APL4LFUgL8Ijn3LZMqANA9f/TIO6fJFmAaFWoW6sCv+guUfued44PvVBQVknFJGRe9JsS6qAWzxkQNe6xG1Ry2ikpdy3UugLWe8qRI0eGMuY21zYThxi7pXerW0ljSFoQUUCCGxJa5gijX3QiRF1WGivtXvDRLBTRvy6n1uXa36YFMeyI2/wx68a3GO5rv2au3Zp9xwJWxGbp7+pk6NcaX7yRJ8tJPenahA3ch7OSo9SyvczkC38pQPJWcZa/E0LzinrxGVAzAvH/Q==
+Content-Type: multipart/alternative;
+	boundary="_000_MA0P287MB291079E051A3C9A0BF4A4FBE9A2D2MA0P287MB2910INDP_"
+MIME-Version: 1.0
+
+--_000_MA0P287MB291079E051A3C9A0BF4A4FBE9A2D2MA0P287MB2910INDP_
+Content-Type: text/plain; charset="Windows-1252"
+Content-Transfer-Encoding: quoted-printable
+
+Hi Anthony,
+This sounds interesting =97 do you offer a trial period?
+We=92d prefer to measure the actual impact before committing.
+Thanks,
+Kevin
+________________________________
+From: Hirushiharan Thevendran <hirushiharan.thevendran@lowcodeminds.com>
+Sent: 22 April 2026 16:19
+To: Hemavathy V <hemavathy.v@lowcodeminds.com>
+Subject: Idea to increase average deal size using analytics
+
+Hi Team,
+Adding our advanced analytics module could help your team identify high-pro=
+pensity buyers, potentially increasing deal sizes by ~$5,000 on average.
+Let me know if you=92d like a quick demo.
+Best,
+Anthony
+
+[https://lowcodeminds.blob.core.windows.net/wallpaper/Global-Achievers%E2%8=
+0%99-Award_Email-signature.jpg?sp=3Dr&st=3D2026-04-06T05:38:34Z&se=3D2026-1=
+1-30T13:53:34Z&sv=3D2024-11-04&sr=3Db&sig=3DGQjYfUSfjCs8qhZhR3%2F0lbvlvFCBF=
+NgbpEnBXs0dRac%3D] <https://www.lowcodeminds.com/news/lowcodeminds-global-a=
+chievers-award-2026/>
+
+--_000_MA0P287MB291079E051A3C9A0BF4A4FBE9A2D2MA0P287MB2910INDP_
+Content-Type: text/html; charset="Windows-1252"
+Content-Transfer-Encoding: quoted-printable
+
+<html>
+<head>
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3DWindows-1=
+252">
+<style type=3D"text/css" style=3D"display:none;"> P {margin-top:0;margin-bo=
+ttom:0;} </style>
+</head>
+<body dir=3D"ltr">
+<div class=3D"elementToProof" style=3D"margin-top: 1em; margin-bottom: 1em;=
+ font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, Calibri, Helv=
+etica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);">
+Hi Anthony,</div>
+<div class=3D"elementToProof" style=3D"margin-top: 1em; margin-bottom: 1em;=
+ font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, Calibri, Helv=
+etica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);">
+This sounds interesting =97 do you offer a trial period?</div>
+<div class=3D"elementToProof" style=3D"margin-top: 1em; margin-bottom: 1em;=
+ font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, Calibri, Helv=
+etica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);">
+We=92d prefer to measure the actual impact before committing.</div>
+<div class=3D"elementToProof" style=3D"margin-top: 1em; margin-bottom: 1em;=
+ font-family: Aptos, Aptos_EmbeddedFont, Aptos_MSFontService, Calibri, Helv=
+etica, sans-serif; font-size: 12pt; color: rgb(0, 0, 0);">
+Thanks,<br>
+Kevin<br>
+</div>
+<div id=3D"appendonsend"></div>
+<hr style=3D"display:inline-block;width:98%" tabindex=3D"-1">
+<div id=3D"divRplyFwdMsg" dir=3D"ltr"><font face=3D"Calibri, sans-serif" st=
+yle=3D"font-size:11pt" color=3D"#000000"><b>From:</b> Hirushiharan Thevendr=
+an &lt;hirushiharan.thevendran@lowcodeminds.com&gt;<br>
+<b>Sent:</b> 22 April 2026 16:19<br>
+<b>To:</b> Hemavathy V &lt;hemavathy.v@lowcodeminds.com&gt;<br>
+<b>Subject:</b> Idea to increase average deal size using analytics</font>
+<div>&nbsp;</div>
+</div>
+<style type=3D"text/css" style=3D"display:none">
+<!--
+p
+	{margin-top:0;
+	margin-bottom:0}
+-->
+</style>
+<div dir=3D"ltr">
+<div class=3D"x_elementToProof" style=3D"margin-top:1em; margin-bottom:1em;=
+ font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica=
+,sans-serif; font-size:12pt; color:rgb(0,0,0)">
+Hi Team,</div>
+<div class=3D"x_elementToProof" style=3D"margin-top:1em; margin-bottom:1em;=
+ font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica=
+,sans-serif; font-size:12pt; color:rgb(0,0,0)">
+Adding our advanced analytics module could help your team identify high-pro=
+pensity buyers, potentially increasing deal sizes by ~$5,000 on average.</d=
+iv>
+<div class=3D"x_elementToProof" style=3D"margin-top:1em; margin-bottom:1em;=
+ font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica=
+,sans-serif; font-size:12pt; color:rgb(0,0,0)">
+Let me know if you=92d like a quick demo.</div>
+<div class=3D"x_elementToProof" style=3D"margin-top:1em; margin-bottom:1em;=
+ font-family:Aptos,Aptos_EmbeddedFont,Aptos_MSFontService,Calibri,Helvetica=
+,sans-serif; font-size:12pt; color:rgb(0,0,0)">
+Best,<br>
+Anthony</div>
+<div class=3D"x_elementToProof" style=3D"font-family:Aptos,Aptos_EmbeddedFo=
+nt,Aptos_MSFontService,Calibri,Helvetica,sans-serif; font-size:12pt; color:=
+rgb(0,0,0)">
+<br>
+</div>
+<div class=3D"x_elementToProof"></div>
+<table>
+<tbody>
+<tr>
+<td><a href=3D"https://www.lowcodeminds.com/news/lowcodeminds-global-achiev=
+ers-award-2026/ "><img style=3D"display:block; max-width:600px; width:70%; =
+height:50%" src=3D"https://lowcodeminds.blob.core.windows.net/wallpaper/Glo=
+bal-Achievers%E2%80%99-Award_Email-signature.jpg?sp=3Dr&amp;st=3D2026-04-06=
+T05:38:34Z&amp;se=3D2026-11-30T13:53:34Z&amp;sv=3D2024-11-04&amp;sr=3Db&amp=
+;sig=3DGQjYfUSfjCs8qhZhR3%2F0lbvlvFCBFNgbpEnBXs0dRac%3D">
+</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</body>
+</html>
+
+--_000_MA0P287MB291079E051A3C9A0BF4A4FBE9A2D2MA0P287MB2910INDP_--

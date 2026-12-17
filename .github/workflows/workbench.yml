@@ -1,0 +1,58 @@
+name: Workbench checks
+on: [push, pull_request]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    services:
+      mysql:
+        image: mysql:8.4
+        env:
+          MYSQL_DATABASE: revenue_variance
+          MYSQL_USER: revenue_app
+          MYSQL_PASSWORD: fixture_app_password
+          MYSQL_ROOT_PASSWORD: fixture_root_password
+        ports:
+          - 3306:3306
+        options: >-
+          --health-cmd="mysqladmin ping --silent"
+          --health-interval=5s --health-timeout=3s --health-retries=20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - run: pip install -r backend/requirements.txt pytest
+      - run: python -m pytest -q
+        working-directory: backend
+      - run: |
+          alembic upgrade head
+          alembic check
+          python -m app.fixtures '../docs/Synthetic Data'
+        env:
+          DATABASE_URL: mysql+pymysql://revenue_app:fixture_app_password@127.0.0.1:3306/revenue_variance
+        working-directory: backend
+      - run: npm ci && npm run build
+        working-directory: frontend
+      - name: Browser smoke test on a fresh database
+        env:
+          DATABASE_URL: sqlite:////tmp/revenue-browser.db
+          PRIVATE_FILES: /tmp/revenue-browser-files
+        run: |
+          pip install playwright
+          python -m playwright install --with-deps chromium
+          (cd backend && python -m uvicorn app.main:app --port 8000) &
+          (cd frontend && npm run dev -- --host 127.0.0.1) &
+          for attempt in $(seq 1 30); do
+            if curl -fsS http://127.0.0.1:8000/health/ready && curl -fsS http://127.0.0.1:5173/ >/dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          (cd backend && python -m app.worker) &
+          python frontend/e2e/reconciliation.py

@@ -1,0 +1,1567 @@
+{
+  "exportedAt": "2026-12-07T16:36:15.274299+00:00",
+  "mailbox": "hirushiharan.thevendran@lowcodeminds.com",
+  "folderPath": "billing-automation/revenue",
+  "folderId": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAuAAAAAADETs-L9AkpQb-KqI08rQiQAQCMRybq3DZYTrjb-pcV6VGfAAPMFT65AAA=",
+  "messageCount": 46,
+  "threadCount": 32,
+  "attachmentCount": 1,
+  "errors": [],
+  "threads": [
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAG-uc4suKMpMhtMMlrf3OpM=",
+      "subject": "Rapid Telecom – upcoming volume changes this quarter",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T10:37:01Z",
+      "lastReceived": "2026-04-22T10:37:46Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcowAAA=",
+          "internetMessageId": "<MA0P287MB29107437CA4DA25DA5020B779A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAG-uc4suKMpMhtMMlrf3OpM=",
+          "subject": "Rapid Telecom – upcoming volume changes this quarter",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:37:01Z",
+          "sentDateTime": "2026-04-22T10:36:57Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcowAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T103701Z_Rapid Telecom – upcoming volume changes_8edb27fc991d.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco2AAA=",
+          "internetMessageId": "<MAZP287MB050256F75A6116C619B8A35D822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAG-uc4suKMpMhtMMlrf3OpM=",
+          "subject": "Re: Rapid Telecom – upcoming volume changes this quarter",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:37:46Z",
+          "sentDateTime": "2026-04-22T10:37:45Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco2AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T103746Z_Re_ Rapid Telecom – upcoming volume chan_7df30b595ffe.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQACiKO4QqyshBtXXFL7-Mt38=",
+      "subject": "Bright Foods – service mix changes & digital adoption",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T10:39:47Z",
+      "lastReceived": "2026-04-22T10:40:19Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcovAAA=",
+          "internetMessageId": "<MA0P287MB29107787EE3BEC2482B8B85C9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQACiKO4QqyshBtXXFL7-Mt38=",
+          "subject": "Bright Foods – service mix changes & digital adoption",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:39:47Z",
+          "sentDateTime": "2026-04-22T10:39:46Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcovAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T103947Z_Bright Foods – service mix changes & dig_e39d28222fe1.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcozAAA=",
+          "internetMessageId": "<MAZP287MB0502EF02445C689658715A37822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQACiKO4QqyshBtXXFL7-Mt38=",
+          "subject": "Re: Bright Foods – service mix changes & digital adoption",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:40:19Z",
+          "sentDateTime": "2026-04-22T10:40:19Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcozAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104019Z_Re_ Bright Foods – service mix changes &_545c5adba97a.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAPiJeZpDXMNOgYo8MJXuOrg=",
+      "subject": "Pioneer Solutions – pricing review & invoice differences",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T10:41:15Z",
+      "lastReceived": "2026-04-22T10:41:48Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcouAAA=",
+          "internetMessageId": "<MA0P287MB29105335EB3E01ECC376BD949A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAPiJeZpDXMNOgYo8MJXuOrg=",
+          "subject": "Pioneer Solutions – pricing review & invoice differences",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:41:15Z",
+          "sentDateTime": "2026-04-22T10:41:12Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcouAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104115Z_Pioneer Solutions – pricing review & inv_e53417b11bb9.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcpGAAA=",
+          "internetMessageId": "<MAZP287MB0502562D6DAF3097E0E1561C822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAPiJeZpDXMNOgYo8MJXuOrg=",
+          "subject": "Re: Pioneer Solutions – pricing review & invoice differences",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:41:48Z",
+          "sentDateTime": "2026-04-22T10:41:47Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcpGAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104148Z_Re_ Pioneer Solutions – pricing review &_fc19cc0188d0.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAGdIyoEfZcVNm_WzY63J59A=",
+      "subject": "Velocity Hospitality – delays impacting billing timeline",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T10:42:35Z",
+      "lastReceived": "2026-04-22T10:43:02Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcotAAA=",
+          "internetMessageId": "<MA0P287MB291096836B4B890AE5CE759C9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAGdIyoEfZcVNm_WzY63J59A=",
+          "subject": "Velocity Hospitality – delays impacting billing timeline",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:42:35Z",
+          "sentDateTime": "2026-04-22T10:42:34Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcotAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104235Z_Velocity Hospitality – delays impacting_9a7edca6bef5.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcpEAAA=",
+          "internetMessageId": "<MAZP287MB05022F061EC18402D0D65914822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAGdIyoEfZcVNm_WzY63J59A=",
+          "subject": "Re: Velocity Hospitality – delays impacting billing timeline",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:43:02Z",
+          "sentDateTime": "2026-04-22T10:43:01Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcpEAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104302Z_Re_ Velocity Hospitality – delays impact_3cc5f10d6f86.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAEnWewHCQThPoZS_FWaduog=",
+      "subject": "Noticed some revenue gaps in your latest billing cycle",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T10:45:46Z",
+      "lastReceived": "2026-04-22T10:47:43Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcpCAAA=",
+          "internetMessageId": "<MAZP287MB0502992A433A6BFA822A23DD822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAEnWewHCQThPoZS_FWaduog=",
+          "subject": "Noticed some revenue gaps in your latest billing cycle",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:45:46Z",
+          "sentDateTime": "2026-04-22T10:45:46Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcpCAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104546Z_Noticed some revenue gaps in your latest_43ab3b8bb285.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcosAAA=",
+          "internetMessageId": "<MA0P287MB2910B3AA4B0DFB59DC525DCC9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAEnWewHCQThPoZS_FWaduog=",
+          "subject": "Re: Noticed some revenue gaps in your latest billing cycle",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:47:43Z",
+          "sentDateTime": "2026-04-22T10:47:41Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcosAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104743Z_Re_ Noticed some revenue gaps in your la_0b82de0dd040.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAFt5mrQYnY9JjWBHpiYF_Wg=",
+      "subject": "Quick insight on improving your Q4 revenue outlook",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T10:47:57Z",
+      "lastReceived": "2026-04-22T10:48:30Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcpAAAA=",
+          "internetMessageId": "<MAZP287MB050266F6182B1072CA0684D3822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAFt5mrQYnY9JjWBHpiYF_Wg=",
+          "subject": "Quick insight on improving your Q4 revenue outlook",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:47:57Z",
+          "sentDateTime": "2026-04-22T10:47:57Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcpAAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104757Z_Quick insight on improving your Q4 reven_ccbbbc98088a.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcorAAA=",
+          "internetMessageId": "<MA0P287MB2910AEB232F4865C9B0E3D389A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAFt5mrQYnY9JjWBHpiYF_Wg=",
+          "subject": "Re: Quick insight on improving your Q4 revenue outlook",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:48:30Z",
+          "sentDateTime": "2026-04-22T10:48:29Z",
+          "isRead": false,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcorAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104830Z_Re_ Quick insight on improving your Q4 r_6f9a7c699bf7.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAHBQFf88ivNGumPcojaugk8=",
+      "subject": "Potential cost savings by consolidating your current tools",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T10:48:44Z",
+      "lastReceived": "2026-04-22T10:49:12Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco_AAA=",
+          "internetMessageId": "<MAZP287MB0502799C8681B888EEE03D97822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAHBQFf88ivNGumPcojaugk8=",
+          "subject": "Potential cost savings by consolidating your current tools",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:48:44Z",
+          "sentDateTime": "2026-04-22T10:48:44Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco%2BAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104844Z_Potential cost savings by consolidating_6fb433986de0.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcoqAAA=",
+          "internetMessageId": "<MA0P287MB29102FCE278AB0D8C35C43B89A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAHBQFf88ivNGumPcojaugk8=",
+          "subject": "Re: Potential cost savings by consolidating your current tools",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:49:12Z",
+          "sentDateTime": "2026-04-22T10:49:11Z",
+          "isRead": false,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcoqAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104912Z_Re_ Potential cost savings by consolidat_a9b53108bfde.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAFsthSGqklxFr03MCEYK8fw=",
+      "subject": "Idea to increase average deal size using analytics",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T10:49:25Z",
+      "lastReceived": "2026-04-22T10:49:46Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco8AAA=",
+          "internetMessageId": "<MAZP287MB0502D7E361395F72D9379813822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAFsthSGqklxFr03MCEYK8fw=",
+          "subject": "Idea to increase average deal size using analytics",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:49:25Z",
+          "sentDateTime": "2026-04-22T10:49:25Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco8AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104925Z_Idea to increase average deal size using_319c7c37d2f9.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcopAAA=",
+          "internetMessageId": "<MA0P287MB291079E051A3C9A0BF4A4FBE9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAFsthSGqklxFr03MCEYK8fw=",
+          "subject": "Re: Idea to increase average deal size using analytics",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:49:46Z",
+          "sentDateTime": "2026-04-22T10:49:44Z",
+          "isRead": false,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcopAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T104946Z_Re_ Idea to increase average deal size u_35b950f179b8.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQALaLdhdXh6VAtMrkQkAWLuM=",
+      "subject": "Long-term cost comparison vs your current solution",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T10:51:01Z",
+      "lastReceived": "2026-04-22T10:51:20Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco7AAA=",
+          "internetMessageId": "<MAZP287MB0502F8D2416394B698364FAC822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQALaLdhdXh6VAtMrkQkAWLuM=",
+          "subject": "Long-term cost comparison vs your current solution",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:51:01Z",
+          "sentDateTime": "2026-04-22T10:51:00Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco7AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T105101Z_Long-term cost comparison vs your curren_4a5e5fef65e8.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcooAAA=",
+          "internetMessageId": "<MA0P287MB2910C0EB8A9A8F3B32E455989A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQALaLdhdXh6VAtMrkQkAWLuM=",
+          "subject": "Re: Long-term cost comparison vs your current solution",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:51:20Z",
+          "sentDateTime": "2026-04-22T10:51:17Z",
+          "isRead": false,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcooAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T105120Z_Re_ Long-term cost comparison vs your cu_7bb2fd900d20.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAIOMBG8wZRFLsPIvCoeRrZY=",
+      "subject": "API usage spike and cost optimization options",
+      "messageCount": 3,
+      "firstReceived": "2026-04-22T10:52:15Z",
+      "lastReceived": "2026-04-22T10:54:06Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco4AAA=",
+          "internetMessageId": "<MAZP287MB0502687C8AF35BD357EFCFFC822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAIOMBG8wZRFLsPIvCoeRrZY=",
+          "subject": "API usage spike and cost optimization options",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:52:15Z",
+          "sentDateTime": "2026-04-22T10:52:15Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco4AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T105215Z_API usage spike and cost optimization op_9bd941bd48ac.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFconAAA=",
+          "internetMessageId": "<MA0P287MB2910F4C7D8827198FDECCDD79A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAIOMBG8wZRFLsPIvCoeRrZY=",
+          "subject": "Re: API usage spike and cost optimization options",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:53:14Z",
+          "sentDateTime": "2026-04-22T10:53:12Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFconAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T105314Z_Re_ API usage spike and cost optimizatio_82b519a23968.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco3AAA=",
+          "internetMessageId": "<MAZP287MB0502A61925AA82F27BFC6327822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAIOMBG8wZRFLsPIvCoeRrZY=",
+          "subject": "Re: API usage spike and cost optimization options",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:54:06Z",
+          "sentDateTime": "2026-04-22T10:54:05Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco3AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T105406Z_Re_ API usage spike and cost optimizatio_ee89231de4ce.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAP0xaK6BAZpAg2Vxa1KjolQ=",
+      "subject": "Update on upcoming campaigns for next quarter",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T10:55:13Z",
+      "lastReceived": "2026-04-22T10:57:19Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcomAAA=",
+          "internetMessageId": "<MA0P287MB291064F2888696F21AD940089A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAP0xaK6BAZpAg2Vxa1KjolQ=",
+          "subject": "Update on upcoming campaigns for next quarter",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:55:13Z",
+          "sentDateTime": "2026-04-22T10:55:12Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcomAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T105513Z_Update on upcoming campaigns for next qu_374246647fb6.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco0AAA=",
+          "internetMessageId": "<MAZP287MB050252C2235F5D3A004E8499822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAP0xaK6BAZpAg2Vxa1KjolQ=",
+          "subject": "Re: Update on upcoming campaigns for next quarter",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Kawisha Nilmani",
+              "address": "kawisha.nilmani@lowcodeminds.com"
+            }
+          ],
+          "cc": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:57:19Z",
+          "sentDateTime": "2026-04-22T10:57:19Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco0AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T105719Z_Re_ Update on upcoming campaigns for nex_524a86ff84f6.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAMCYyx3zmEpIhF4oB-ihDGc=",
+      "subject": "Lower outreach activity post enrollment cycle",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T10:58:34Z",
+      "lastReceived": "2026-04-22T10:59:16Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcolAAA=",
+          "internetMessageId": "<MA0P287MB291042BD1EE64B597409264D9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAMCYyx3zmEpIhF4oB-ihDGc=",
+          "subject": "Lower outreach activity post enrollment cycle",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:58:34Z",
+          "sentDateTime": "2026-04-22T10:58:32Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcolAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T105834Z_Lower outreach activity post enrollment_2e1de33ae439.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcoxAAA=",
+          "internetMessageId": "<MAZP287MB0502E5DBBB257AE5D73B6681822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAMCYyx3zmEpIhF4oB-ihDGc=",
+          "subject": "Re: Lower outreach activity post enrollment cycle",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Kawisha Nilmani",
+              "address": "kawisha.nilmani@lowcodeminds.com"
+            }
+          ],
+          "cc": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T10:59:16Z",
+          "sentDateTime": "2026-04-22T10:59:15Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcoxAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T105916Z_Re_ Lower outreach activity post enrollm_b535b7e870ac.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAG2Nza1NHZdFg8jxe51lSv0=",
+      "subject": "Campaign delay – rescheduling to next month",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:00:23Z",
+      "lastReceived": "2026-04-22T11:00:23Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcokAAA=",
+          "internetMessageId": "<MA0P287MB2910083E6E2C982FAA6E942C9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAG2Nza1NHZdFg8jxe51lSv0=",
+          "subject": "Campaign delay – rescheduling to next month",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:00:23Z",
+          "sentDateTime": "2026-04-22T11:00:22Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcokAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T110023Z_Campaign delay – rescheduling to next mo_c51b8d1955fd.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAOAY5mH1iQ5Hne921eOV-2s=",
+      "subject": "Revenue likely shifting to next billing cycle",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:01:04Z",
+      "lastReceived": "2026-04-22T11:01:04Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcpHAAA=",
+          "internetMessageId": "<MAZP287MB05028D7F9677608440CB7AC3822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAOAY5mH1iQ5Hne921eOV-2s=",
+          "subject": "Revenue likely shifting to next billing cycle",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Kawisha Nilmani",
+              "address": "kawisha.nilmani@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:01:04Z",
+          "sentDateTime": "2026-04-22T11:01:04Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcpHAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T110104Z_Revenue likely shifting to next billing_50929d41c302.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQADcK5oiviMlCrW7OrxuTKhw=",
+      "subject": "Moving away from print marketing",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:01:59Z",
+      "lastReceived": "2026-04-22T11:01:59Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcojAAA=",
+          "internetMessageId": "<MA0P287MB2910497F8D88676213C191DF9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQADcK5oiviMlCrW7OrxuTKhw=",
+          "subject": "Moving away from print marketing",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:01:59Z",
+          "sentDateTime": "2026-04-22T11:01:58Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcojAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T110159Z_Moving away from print marketing_e4c0b4971a69.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAH0LPxFhoGlIgQt646BQRKI=",
+      "subject": "Bright Foods account marked as lost",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:03:36Z",
+      "lastReceived": "2026-04-22T11:03:36Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcpFAAA=",
+          "internetMessageId": "<MAZP287MB050265C7315A986D5C100685822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAH0LPxFhoGlIgQt646BQRKI=",
+          "subject": "Bright Foods account marked as lost",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Kawisha Nilmani",
+              "address": "kawisha.nilmani@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:03:36Z",
+          "sentDateTime": "2026-04-22T11:03:36Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcpFAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T110336Z_Bright Foods account marked as lost_de43f3f622f9.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAEgTA6wjKwVMrog2V-B839k=",
+      "subject": "Need to revisit pricing on current agreement",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:04:13Z",
+      "lastReceived": "2026-04-22T11:04:13Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcoiAAA=",
+          "internetMessageId": "<MA0P287MB2910E41EED6A8567081667749A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAEgTA6wjKwVMrog2V-B839k=",
+          "subject": "Need to revisit pricing on current agreement",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:04:13Z",
+          "sentDateTime": "2026-04-22T11:04:11Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcoiAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T110413Z_Need to revisit pricing on current agree_7191ce1c3ed7.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAHLvwkIXvdtDlIKB6WGLRxQ=",
+      "subject": "Additional discount applied for Dynamic Medical",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:04:39Z",
+      "lastReceived": "2026-04-22T11:04:39Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcpDAAA=",
+          "internetMessageId": "<MAZP287MB05026D447115393ED83F2337822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAHLvwkIXvdtDlIKB6WGLRxQ=",
+          "subject": "Additional discount applied for Dynamic Medical",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Kawisha Nilmani",
+              "address": "kawisha.nilmani@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:04:39Z",
+          "sentDateTime": "2026-04-22T11:04:39Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcpDAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T110439Z_Additional discount applied for Dynamic_ae816ec539be.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAGeQTIX9LJFDjJdkS2PRYRM=",
+      "subject": "Billing discrepancy identified in recent invoices",
+      "messageCount": 2,
+      "firstReceived": "2026-04-22T11:05:56Z",
+      "lastReceived": "2026-04-22T11:06:21Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcohAAA=",
+          "internetMessageId": "<MA0P287MB2910D7469B470B1182587F599A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAGeQTIX9LJFDjJdkS2PRYRM=",
+          "subject": "Billing discrepancy identified in recent invoices",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:05:56Z",
+          "sentDateTime": "2026-04-22T11:05:55Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcohAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T110556Z_Billing discrepancy identified in recent_2c42e4b6932b.eml",
+          "attachments": []
+        },
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcpBAAA=",
+          "internetMessageId": "<MAZP287MB05023A26DFA5F296F4CA0C69822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAGeQTIX9LJFDjJdkS2PRYRM=",
+          "subject": "Re: Billing discrepancy identified in recent invoices",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:06:21Z",
+          "sentDateTime": "2026-04-22T11:06:21Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcpBAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T110621Z_Re_ Billing discrepancy identified in re_d39164cce75b.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAOAWiM09re5NgrPNDomzIVU=",
+      "subject": "Repeated delays in job processing this week",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:07:03Z",
+      "lastReceived": "2026-04-22T11:07:03Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcogAAA=",
+          "internetMessageId": "<MA0P287MB2910F39BA7103E3E4CDD42039A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAOAWiM09re5NgrPNDomzIVU=",
+          "subject": "Repeated delays in job processing this week",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:07:03Z",
+          "sentDateTime": "2026-04-22T11:07:02Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcogAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T110703Z_Repeated delays in job processing this w_1571383a6093.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQACy0F2L_N71OoXefT-Ykk08=",
+      "subject": "Concern regarding missed SLAs",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:07:47Z",
+      "lastReceived": "2026-04-22T11:07:47Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco-AAA=",
+          "internetMessageId": "<MAZP287MB0502CD513245BBD14C1433E7822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQACy0F2L_N71OoXefT-Ykk08=",
+          "subject": "Concern regarding missed SLAs",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Kawisha Nilmani",
+              "address": "kawisha.nilmani@lowcodeminds.com"
+            }
+          ],
+          "cc": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:07:47Z",
+          "sentDateTime": "2026-04-22T11:07:46Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco%2FAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T110747Z_Concern regarding missed SLAs_8b144ed2de8f.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAFnH_uUE4PROhoURb8YQmj4=",
+      "subject": "Fw: Update on postage rate changes effective next month",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:09:28Z",
+      "lastReceived": "2026-04-22T11:09:28Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcofAAA=",
+          "internetMessageId": "<PN3P287MB2998DCA9CC9BF10D2E95D779912D2@PN3P287MB2998.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAFnH_uUE4PROhoURb8YQmj4=",
+          "subject": "Fw: Update on postage rate changes effective next month",
+          "from": {
+            "name": "Kawisha Nilmani",
+            "address": "kawisha.nilmani@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:09:28Z",
+          "sentDateTime": "2026-04-22T11:09:26Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcofAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T110928Z_Fw_ Update on postage rate changes effec_cbe55c5ea87d.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQACYN9q2x8eRMoAhuBZjVYY0=",
+      "subject": "Quick sync on next week’s catch-up",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:11:23Z",
+      "lastReceived": "2026-04-22T11:11:23Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcoeAAA=",
+          "internetMessageId": "<MA0P287MB29103BAB6C63122612A8C8599A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQACYN9q2x8eRMoAhuBZjVYY0=",
+          "subject": "Quick sync on next week’s catch-up",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:11:23Z",
+          "sentDateTime": "2026-04-22T11:11:22Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcoeAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T111123Z_Quick sync on next week’s catch-up_ce4f15416295.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQALbx50spOLlAsN7eUmIFkSY=",
+      "subject": "Out of office – this Friday",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:11:43Z",
+      "lastReceived": "2026-04-22T11:11:43Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcodAAA=",
+          "internetMessageId": "<MA0P287MB29109FF9586037B26718A5EE9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQALbx50spOLlAsN7eUmIFkSY=",
+          "subject": "Out of office – this Friday",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:11:43Z",
+          "sentDateTime": "2026-04-22T11:11:42Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcodAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T111143Z_Out of office – this Friday_7aef95e46da4.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAOef_2kub3BFtzQkr-LpSQs=",
+      "subject": "Invoice copy request – March",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:11:52Z",
+      "lastReceived": "2026-04-22T11:11:52Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco9AAA=",
+          "internetMessageId": "<MAZP287MB05028F9BF18E6F4EB96D0EB2822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAOef_2kub3BFtzQkr-LpSQs=",
+          "subject": "Invoice copy request – March",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:11:52Z",
+          "sentDateTime": "2026-04-22T11:11:51Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco9AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T111152Z_Invoice copy request – March_cb407f5d6287.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQANx6AJgSUvFCtKD3d0mTprs=",
+      "subject": "Meeting notes from yesterday",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:12:03Z",
+      "lastReceived": "2026-04-22T11:12:03Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcocAAA=",
+          "internetMessageId": "<MA0P287MB2910B7C4F7642485886F24CF9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQANx6AJgSUvFCtKD3d0mTprs=",
+          "subject": "Meeting notes from yesterday",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:12:03Z",
+          "sentDateTime": "2026-04-22T11:12:01Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcocAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T111203Z_Meeting notes from yesterday_b0cd03fcafcd.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAGYNLBQr5SBPhDCcmJRpjnQ=",
+      "subject": "Document received, thanks",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:12:18Z",
+      "lastReceived": "2026-04-22T11:12:18Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcobAAA=",
+          "internetMessageId": "<MA0P287MB2910EE446A715067A5C2E39F9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAGYNLBQr5SBPhDCcmJRpjnQ=",
+          "subject": "Document received, thanks",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:12:18Z",
+          "sentDateTime": "2026-04-22T11:12:17Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcobAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T111218Z_Document received, thanks_f8204ea1a1ca.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAI5K_VW6YApCuvf4ZOVu2uY=",
+      "subject": "Holiday greetings",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:12:44Z",
+      "lastReceived": "2026-04-22T11:12:44Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcoaAAA=",
+          "internetMessageId": "<MA0P287MB2910DB27968B73A6531F991F9A2D2@MA0P287MB2910.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAI5K_VW6YApCuvf4ZOVu2uY=",
+          "subject": "Holiday greetings",
+          "from": {
+            "name": "Hemavathy V",
+            "address": "hemavathy.v@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hirushiharan Thevendran",
+              "address": "hirushiharan.thevendran@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:12:44Z",
+          "sentDateTime": "2026-04-22T11:12:42Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcoaAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T111244Z_Holiday greetings_3baa6f3e2ed8.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAN_twPLuhvZMpPYia6j0JwQ=",
+      "subject": "Sharing updated contact details",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:13:15Z",
+      "lastReceived": "2026-04-22T11:13:15Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco6AAA=",
+          "internetMessageId": "<MAZP287MB05024A743FC4E768B55B2C3A822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAN_twPLuhvZMpPYia6j0JwQ=",
+          "subject": "Sharing updated contact details",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:13:15Z",
+          "sentDateTime": "2026-04-22T11:13:14Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": true,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco6AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T111315Z_Sharing updated contact details_374a9b381a31.eml",
+          "attachments": [
+            {
+              "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco6AAABEgAQAHak0yueR3xGmuM_ylImk84=",
+              "name": "collections-dummy-data.xlsx",
+              "contentType": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+              "size": 4155727,
+              "isInline": false,
+              "type": "fileAttachment",
+              "path": "attachments/20260422T111315Z_Sharing updated contact details_374a9b381a31/collections-dummy-data.xlsx"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAPo3iywkvrxOnSE7MzFzhBg=",
+      "subject": "Access issue resolved",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:13:31Z",
+      "lastReceived": "2026-04-22T11:13:31Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco5AAA=",
+          "internetMessageId": "<MAZP287MB0502390FC0D921C46C38CE21822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAPo3iywkvrxOnSE7MzFzhBg=",
+          "subject": "Access issue resolved",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:13:31Z",
+          "sentDateTime": "2026-04-22T11:13:31Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco5AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T111331Z_Access issue resolved_50073b332794.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAAOGR2shugRKuvuniASVuYs=",
+      "subject": "System maintenance notification",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:13:46Z",
+      "lastReceived": "2026-04-22T11:13:46Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFco1AAA=",
+          "internetMessageId": "<MAZP287MB0502C2A885E95656B8A466FB822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAAOGR2shugRKuvuniASVuYs=",
+          "subject": "System maintenance notification",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:13:46Z",
+          "sentDateTime": "2026-04-22T11:13:46Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFco1AAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T111346Z_System maintenance notification_3285c198352c.eml",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAJ0GxM3FYKtHpHsz-MTWPvM=",
+      "subject": "General inquiry",
+      "messageCount": 1,
+      "firstReceived": "2026-04-22T11:14:23Z",
+      "lastReceived": "2026-04-22T11:14:23Z",
+      "messages": [
+        {
+          "id": "AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs-L9AkpQb-KqI08rQiQBwCMRybq3DZYTrjb-pcV6VGfAAPMFT65AACMRybq3DZYTrjb-pcV6VGfAAPMFcoyAAA=",
+          "internetMessageId": "<MAZP287MB05022C6EDCBC744EDB379FFB822D2@MAZP287MB0502.INDP287.PROD.OUTLOOK.COM>",
+          "conversationId": "AAQkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQAQAJ0GxM3FYKtHpHsz-MTWPvM=",
+          "subject": "General inquiry",
+          "from": {
+            "name": "Hirushiharan Thevendran",
+            "address": "hirushiharan.thevendran@lowcodeminds.com"
+          },
+          "to": [
+            {
+              "name": "Hemavathy V",
+              "address": "hemavathy.v@lowcodeminds.com"
+            }
+          ],
+          "cc": [],
+          "bcc": [],
+          "receivedDateTime": "2026-04-22T11:14:23Z",
+          "sentDateTime": "2026-04-22T11:14:23Z",
+          "isRead": true,
+          "importance": "normal",
+          "categories": [],
+          "hasAttachments": false,
+          "webLink": "https://outlook.office365.com/owa/?ItemID=AAMkADQ1Njc2NDMzLTAyZDgtNDk4Mi1iNDRiLTAwNGM5MzY2MDA1MQBGAAAAAADETs%2FL9AkpQb%2FKqI08rQiQBwCMRybq3DZYTrjb%2FpcV6VGfAAPMFT65AACMRybq3DZYTrjb%2FpcV6VGfAAPMFcoyAAA%3D&exvsurl=1&viewmodel=ReadMessageItem",
+          "eml": "messages/20260422T111423Z_General inquiry_005a8efb20a6.eml",
+          "attachments": []
+        }
+      ]
+    }
+  ]
+}

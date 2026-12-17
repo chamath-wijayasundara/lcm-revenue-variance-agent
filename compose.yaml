@@ -1,0 +1,71 @@
+name: lcm-revenue-variance
+services:
+  mysql:
+    image: mysql:8.4
+    restart: unless-stopped
+    env_file:
+      - .mysql.env
+    environment:
+      MYSQL_DATABASE: revenue_variance
+      MYSQL_USER: revenue_app
+      MYSQL_ROOT_HOST: localhost
+    ports:
+      - "127.0.0.1:${MYSQL_PORT:-3307}:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", 'MYSQL_PWD="$$MYSQL_PASSWORD" mysql --protocol=TCP -h 127.0.0.1 -u "$$MYSQL_USER" -D "$$MYSQL_DATABASE" -e "SELECT 1" >/dev/null']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 30s
+  api:
+    build: ./backend
+    env_file: .mysql.env
+    environment: &backend-env
+      MYSQL_HOST: mysql
+      MYSQL_PORT: 3306
+      PRIVATE_FILES: /private-files
+    depends_on:
+      mysql:
+        condition: service_healthy
+    volumes:
+      - private_files:/private-files
+    command: ["sh", "-c", "alembic upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port 8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/health/ready', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  worker:
+    build: ./backend
+    env_file: .mysql.env
+    environment:
+      <<: *backend-env
+      OPENAI_API_KEY: "${OPENAI_API_KEY:-}"
+      OPEN_AI_KEY: "${OPEN_AI_KEY:-}"
+      OPENAI_MODEL: "${OPENAI_MODEL:-gpt-6-sol}"
+    command: ["python", "-m", "app.worker"]
+    healthcheck:
+      test: ["CMD", "python", "-m", "app.worker", "--healthcheck"]
+      interval: 15s
+      timeout: 8s
+      retries: 4
+    depends_on:
+      api:
+        condition: service_healthy
+    volumes:
+      - private_files:/private-files
+      - ./docs/Synthetic Data:/fixtures:ro
+  frontend:
+    build: ./frontend
+    environment:
+      API_PROXY: http://api:8000
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:4173:5173"
+volumes:
+  mysql_data:
+  private_files:
